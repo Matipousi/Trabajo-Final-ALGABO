@@ -1,0 +1,7 @@
+escenario,metodo,factible,pedidos_atendidos,n_atendidos,prioridad,cajas,capacidad,viaje_min,servicio_min,total_min,limite_min,ms_mediana,ms_min,ms_max,fase1_ms_mediana,mochilas_revisadas,recorrido,ganador
+E_BASE,referencia,sí,P06 P03 P04 P05 P01,5,71,18,18,59,29,88,130,0.52,0.508,0.791,,,N00-N05-N09-N05-N06-N07-N06-N02-N01-N00,propuesta
+E_BASE,propuesta,sí,P08 P10 P09 P06 P03,5,79,18,18,67,29,96,130,0.957,0.497,0.982,18.355,579/1024,N00-N01-N06-N11-N15-N14-N13-N09-N05-N00,propuesta
+E_CAPACIDAD,referencia,sí,P03 P04 P05,3,47,12,12,45,19,64,130,0.427,0.426,0.453,,,N00-N05-N06-N07-N06-N01-N00,propuesta
+E_CAPACIDAD,propuesta,sí,P10 P09 P06,3,53,12,12,63,19,82,130,0.476,0.472,0.485,reutilizada,876/1024,N00-N05-N09-N14-N15-N14-N13-N09-N05-N00,propuesta
+E_TIEMPO,referencia,sí,P06 P03 P04 P05 P01,5,71,18,18,59,29,88,95,0.508,0.501,0.609,,,N00-N05-N09-N05-N06-N07-N06-N02-N01-N00,propuesta
+E_TIEMPO,propuesta,sí,P09 P10 P08 P07,4,78,18,18,68,27,95,95,0.446,0.442,0.525,reutilizada,593/1024,N00-N05-N09-N13-N14-N15-N11-N10-N05-N00,propuesta
