@@ -1,5 +1,5 @@
-Python 3.15.2 (CPython)
-Sistema: macOS-27.3-arm64-arm-64bit-Mach-O
-Procesador: arm64
-Datos: datos/adaptados
+Python 3.12.4 (CPython)
+Sistema: macOS-13.7.8-x86_64-i386-64bit
+Procesador: x86_64
+Datos: datos/originales
 Medición: time.perf_counter(), ms, mediana de 5 corridas.
