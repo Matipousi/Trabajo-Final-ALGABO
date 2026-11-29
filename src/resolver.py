@@ -2,7 +2,7 @@
 resolver.py — Programa principal: resuelve cada escenario con las dos soluciones.
 
 Ejecutar desde la carpeta del proyecto:
-    python3 src/resolver.py                      # usa datos/originales
+    python3 src/resolver.py                      # usa datos/adaptados (dataset final)
     python3 src/resolver.py datos/otra_carpeta   # cualquier carpeta con los 4 CSV
 
 Etapas:
@@ -147,5 +147,5 @@ def main(carpeta_datos):
 
 
 if __name__ == "__main__":
-    carpeta = Path(sys.argv[1]) if len(sys.argv) > 1 else RAIZ / "datos" / "originales"
+    carpeta = Path(sys.argv[1]) if len(sys.argv) > 1 else RAIZ / "datos" / "adaptados"
     main(carpeta)
