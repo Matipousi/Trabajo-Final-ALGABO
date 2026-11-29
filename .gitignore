@@ -2,5 +2,4 @@ __pycache__/
 .DS_Store
 
 # Notas y argumentos de trabajo (locales, no se suben)
-docs/local.notas.md
-docs/local.argumentos.md
+local.*
