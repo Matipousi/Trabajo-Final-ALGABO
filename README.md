@@ -30,7 +30,7 @@ reutilización de la fase 1 y planes inválidos. Tarda menos de 2 s.
 ```bash
 python3 src/resolver.py [carpeta_de_datos]
 ```
-Resuelve todos los escenarios de la carpeta (por defecto `datos/originales`) con las dos soluciones,
+Resuelve todos los escenarios de la carpeta (por defecto `datos/adaptados`, el dataset final) con las dos soluciones,
 verifica cada plan y escribe los resultados en `resultados/`.
 
 Todas las rutas son relativas a la carpeta del proyecto.
@@ -39,6 +39,8 @@ Todas las rutas son relativas a la carpeta del proyecto.
 | Ruta | Contenido |
 |---|---|
 | `datos/originales/` | Datos sintéticos de la cátedra sin modificar (CSV, LEEME.md, generar_datos.py) |
+| `datos/adaptados/` | Dataset final: original + barrio nuevo (N16–N21, P11–P16) + escenarios E_CIERRE, E_AMPLIADO y E_AMPLIADO_BASE. Ver `CAMBIOS.md` |
+| `src/preparar_datos.py` | Genera `datos/adaptados/` a partir de `datos/originales/` |
 | `src/datos.py` | Carga y validación de los CSV. Acepta las columnas opcionales `pedidos_incluidos` y `conexiones_cerradas` en `escenarios.csv` |
 | `src/grafo.py` | Lista de adyacencia, Dijkstra (heapq, entradas obsoletas), reconstrucción y expansión de recorridos |
 | `src/verificador.py` | Verificador independiente (recalcula todo desde `conexiones.csv`) y criterio de comparación |
