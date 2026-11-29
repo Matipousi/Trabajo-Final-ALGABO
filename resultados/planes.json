@@ -1,0 +1,223 @@
+[
+  {
+    "escenario": "E_BASE",
+    "metodo": "Referencia: greedy de inserción",
+    "pedidos": [
+      "P01",
+      "P03",
+      "P04",
+      "P05",
+      "P06"
+    ],
+    "orden": [
+      "P06",
+      "P03",
+      "P04",
+      "P05",
+      "P01"
+    ],
+    "recorrido": [
+      "N00",
+      "N05",
+      "N09",
+      "N05",
+      "N06",
+      "N07",
+      "N06",
+      "N02",
+      "N01",
+      "N00"
+    ],
+    "verificacion": {
+      "factible": true,
+      "errores": [],
+      "prioridad": 71,
+      "cajas": 18,
+      "viaje": 59,
+      "servicio": 29,
+      "total": 88
+    }
+  },
+  {
+    "escenario": "E_BASE",
+    "metodo": "Propuesta: Held–Karp precalculado + ranking de mochilas",
+    "pedidos": [
+      "P03",
+      "P06",
+      "P08",
+      "P09",
+      "P10"
+    ],
+    "orden": [
+      "P08",
+      "P10",
+      "P09",
+      "P06",
+      "P03"
+    ],
+    "recorrido": [
+      "N00",
+      "N01",
+      "N06",
+      "N11",
+      "N15",
+      "N14",
+      "N13",
+      "N09",
+      "N05",
+      "N00"
+    ],
+    "verificacion": {
+      "factible": true,
+      "errores": [],
+      "prioridad": 79,
+      "cajas": 18,
+      "viaje": 67,
+      "servicio": 29,
+      "total": 96
+    }
+  },
+  {
+    "escenario": "E_CAPACIDAD",
+    "metodo": "Referencia: greedy de inserción",
+    "pedidos": [
+      "P03",
+      "P04",
+      "P05"
+    ],
+    "orden": [
+      "P03",
+      "P04",
+      "P05"
+    ],
+    "recorrido": [
+      "N00",
+      "N05",
+      "N06",
+      "N07",
+      "N06",
+      "N01",
+      "N00"
+    ],
+    "verificacion": {
+      "factible": true,
+      "errores": [],
+      "prioridad": 47,
+      "cajas": 12,
+      "viaje": 45,
+      "servicio": 19,
+      "total": 64
+    }
+  },
+  {
+    "escenario": "E_CAPACIDAD",
+    "metodo": "Propuesta: Held–Karp precalculado + ranking de mochilas",
+    "pedidos": [
+      "P06",
+      "P09",
+      "P10"
+    ],
+    "orden": [
+      "P10",
+      "P09",
+      "P06"
+    ],
+    "recorrido": [
+      "N00",
+      "N05",
+      "N09",
+      "N14",
+      "N15",
+      "N14",
+      "N13",
+      "N09",
+      "N05",
+      "N00"
+    ],
+    "verificacion": {
+      "factible": true,
+      "errores": [],
+      "prioridad": 53,
+      "cajas": 12,
+      "viaje": 63,
+      "servicio": 19,
+      "total": 82
+    }
+  },
+  {
+    "escenario": "E_TIEMPO",
+    "metodo": "Referencia: greedy de inserción",
+    "pedidos": [
+      "P01",
+      "P03",
+      "P04",
+      "P05",
+      "P06"
+    ],
+    "orden": [
+      "P06",
+      "P03",
+      "P04",
+      "P05",
+      "P01"
+    ],
+    "recorrido": [
+      "N00",
+      "N05",
+      "N09",
+      "N05",
+      "N06",
+      "N07",
+      "N06",
+      "N02",
+      "N01",
+      "N00"
+    ],
+    "verificacion": {
+      "factible": true,
+      "errores": [],
+      "prioridad": 71,
+      "cajas": 18,
+      "viaje": 59,
+      "servicio": 29,
+      "total": 88
+    }
+  },
+  {
+    "escenario": "E_TIEMPO",
+    "metodo": "Propuesta: Held–Karp precalculado + ranking de mochilas",
+    "pedidos": [
+      "P07",
+      "P08",
+      "P09",
+      "P10"
+    ],
+    "orden": [
+      "P09",
+      "P10",
+      "P08",
+      "P07"
+    ],
+    "recorrido": [
+      "N00",
+      "N05",
+      "N09",
+      "N13",
+      "N14",
+      "N15",
+      "N11",
+      "N10",
+      "N05",
+      "N00"
+    ],
+    "verificacion": {
+      "factible": true,
+      "errores": [],
+      "prioridad": 78,
+      "cajas": 18,
+      "viaje": 68,
+      "servicio": 27,
+      "total": 95
+    }
+  }
+]
